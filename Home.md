@@ -1,4 +1,5 @@
 # Welcome to the firstrepo wiki!
+![text](wiki/images/someimage.png)
 ![Nature](D:\Vinay\DemoApp\beautiful-nature-at-morning-in-misty-spring-forest-with-sun-picture-id506856658.jpg)
  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sodales sodales est condimentum fringilla. Curabitur blandit quis sapien sit amet ullamcorper. Proin tempus, quam quis malesuada blandit, nisi quam suscipit quam, in consectetur metus eros ac est. Ut sollicitudin augue non nibh dignissim condimentum. Vivamus dapibus ligula sed magna eleifend, at blandit felis hendrerit. Curabitur vitae metus fringilla, venenatis sem quis, scelerisque eros. Mauris id ipsum fringilla, bibendum lacus non, consequat nibh. Curabitur faucibus facilisis felis, ac tincidunt ipsum ultrices non. Nullam at enim nec sapien feugiat tincidunt. Fusce eu arcu metus. Nulla facilisi. Donec id varius nulla. Nulla sollicitudin sem ut tempus vehicula. Cras in lacus mollis, tempor lectus in, pharetra est.
 
